@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: '3.13'
-  version: "0.25.1"
+  version: "0.25.2"
 
 package:
   name: rioxarray
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/rioxarray/rioxarray-${{ version }}.tar.gz
-  sha256: 0ad874171cd227f729b17be0ba8da3be52be7ed891ffc3883055d5b5259eb51a
+  sha256: 97b639bbc6c7e08638f8eacf20bca0153b751ef40cdbe2f304aaf77173e7d735
 
 build:
   number: 0
